@@ -1,8 +1,8 @@
-**### PROPOSAL:** 
+**PROPOSAL:** 
 
 To upgrade Foodbot to a platform that organisations/teams (not just Andela Lagos) can setup and integrate with their internal communication tools (e.g Slack, HipChat, Gmail, etc) to manage their food/catering menu and review system. The new platform should be robust enough to cater for at least the general needs of most teams.
 
-**### REQUIREMENTS:**
+**REQUIREMENTS:**
  
 Any organisation can set up and manage their food menu/review system.  At least in the foreseeable future, individual organisations will be responsible for hosting and maintaining their own instances of the application and database. The onus is on us to provide adequate guides and documentation for them to do this.
 Organisations with teams in different locations e.g Andela Lagos, Nairobi and New York, should be able to create different meal timetables for each team/location. This timetables may be managed by one or multiple admins depending on the organisation's requirements.
@@ -11,7 +11,7 @@ Core Service API: A service that implements all the main data models and busines
 Team Web Client: Basically a front-end dashboard for team admins to sign up/sign in, create their teams and manage their preferences and integrations; manage their teams’ menu cycles, meals and dishes; analyze feedback/ratings to get actionable insight, etc.
 Integration Services: These are apps or Bots that integrate with the popular enterprise communication tools (we can start with Slack and build integrations for other tools in the future) connecting them to the foodbot core service. Team admins should be able to add, manage and configure the integration services they want to use from the web client.
 
-**### ENTITIES AND DEFINITIONS:**
+**ENTITIES AND DEFINITIONS:**
 
 **Timetable**
 
