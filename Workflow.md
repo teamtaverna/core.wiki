@@ -8,11 +8,13 @@
 * Rebase continually with master while working.
 * When the code is ready to be shipped, rebase interactively and squash commits into one that represents the purpose of the ticket on your branch. The final commit should have this structure - `[issue number] commit message`. For example, `[45] Create and style admin page`.
 * Create a pull request to staging for review and move the Trello card to `Code review`.
+* Type a title and description for your pull request referencing the issue number alongside.
 * Ask two people to review your code by mentioning them on the GitHub issue/pull request.
 * The two reviewers must approve your code and all tests must pass before it can be merged to staging.
 * When the reviewers approve, merge to staging and move the Trello card to `QA`.
 * Notify any of the project managers on Trello or whoever created the card as well as any of the code reviewers to check out the staging application to ensure that the issue given was resolved. At least one code reviewer and one project manager or the person that created the card need to approve the card for the issue to be deployed to production. Their approval means moving the card to `Ready to deploy`.
 * Create a pull request from staging to master branch.
+* Type a title and description for your pull request referencing the issue number alongside.
 * Ensure all tests pass and merge to master.
 * Check that the application works well on production.
 * Move the Trello card `Done`.
