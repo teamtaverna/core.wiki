@@ -6,7 +6,7 @@
 * We encourage atomic commits on feature branches.
 * Ensure that the code is test driven.
 * Rebase continually with master while working.
-* When the code is ready to be shipped, rebase interactively and squash commits into one that represents the purpose of the ticket on your branch.
+* When the code is ready to be shipped, rebase interactively and squash commits into one that represents the purpose of the ticket on your branch. The final commit should have this structure - `[issue number] commit message`. For example, `[45] Create and style admin page`.
 * Create a pull request to staging for review and move the Trello card to `Code review`.
 * Ask two people to review your code by mentioning them on the GitHub issue/pull request.
 * The two reviewers must approve your code and all tests must pass before it can be merged to staging.
