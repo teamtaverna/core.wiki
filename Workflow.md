@@ -1,4 +1,19 @@
+* Pick a card on the `To Do` list on the [Trello board](https://trello.com)
+* Add yourself as a member and move it to `In Progress` list
+* If the link to the issue on Github is not stated on the Trello card, it means the issue does not exist yet. Create an issue for it on Github and add the link to the issue as part of the description on the Trello card.
+* Assign yourself to the issue on Github.
+* Checkout to a new branch using the issue number and a summary of the issue as the branch name. For example, 45__create_admin_page.
+* We encourage atomic commits on feature branches.
 * Ensure that the code is test driven.
-* Create a pull request to staging for review.
+* Rebase continually with master while working.
+* When the code is ready to be shipped, rebase interactively and squash commits into one that represents the purpose of the ticket on your branch.
+* Create a pull request to staging for review and move the Trello card to `Code review`.
 * Ask two people to review your code by mentioning them on the GitHub issue/pull request.
-* The two reviewers must approve your code before it can be merged to staging.
+* The two reviewers must approve your code and all tests must pass before it can be merged to staging.
+* When the reviewers approve, merge to staging and move the Trello card to `QA`.
+* Notify any of the project managers on Trello or whoever created the card as well as any of the code reviewers to check out the staging application to ensure that the issue given was resolved. At least one code reviewer and one project manager or the person that created the card need to approve the card for the issue to be deployed to production. Their approval means moving the card to `Ready to deploy`.
+* Create a pull request from staging to master branch.
+* Ensure all tests pass and merge to master.
+* Check that the application works well on production.
+* Move the Trello card `Done`.
+* Delete branch, close pull request and close issue.
