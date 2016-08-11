@@ -1,6 +1,6 @@
 * Pick a card on the `To Do` list on the [Trello board](https://trello.com)
 * Add yourself as a member and move it to `In Progress` list
-* If the link to the issue on Github is not stated on the Trello card, it means the issue does not exist yet. Create an issue for it on Github and add the link to the issue as part of the description on the Trello card.
+* Every Github issue has a corresponding Trello card with said issue's link. However, if there is no issue link, create an issue for it on Github and add the link to the issue as part of the description on the Trello card.
 * Assign yourself to the issue on Github.
 * Checkout to a new branch using the issue number and a summary of the issue as the branch name. For example, `45__create_admin_page`.
 * We encourage atomic commits on feature branches.
