@@ -14,4 +14,4 @@ python manage.py migrate <app_name> <previous_migration_file_number>
 python manage.py makemigrations
 ```
 
-4) Merge successfully to develop
+4) Merge successfully to staging
