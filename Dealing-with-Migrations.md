@@ -7,11 +7,13 @@ If you created a new migration file while working with django models, just befor
 python manage.py migrate <app_name> <previous_migration_file_number>
 ```
 
-2) `pull --rebase` with staging so that you have any newly created migration already in staging that had been created for the app you are working with
+2) Delete the migration file you created
 
-3) Recreate your migration file
+3) `pull --rebase` with staging so that you have any newly created migration already in staging that had been created for the app you are working with
+
+4) Recreate your migration file
 ```
 python manage.py makemigrations
 ```
 
-4) Merge successfully to staging
+5) Merge successfully to staging
