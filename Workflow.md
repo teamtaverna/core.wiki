@@ -13,7 +13,7 @@
 * The two reviewers must approve your code and all tests must pass before it can be merged to staging.
 * When the reviewers approve, merge to staging and move the Trello card to `QA`.
 * Notify any of the project managers on Trello or whoever created the card as well as any of the code reviewers to check out the application on [staging](https://taverna-core-staging.herokuapp.com/) to ensure that the issue given was resolved. At least one code reviewer and one project manager or the person that created the card need to approve the card for the issue to be deployed to production. Their approval means moving the card to `Ready to deploy`.
-* Create a pull request from staging to master branch.
+* Create a pull request from your feature branch to master branch.
 * Type a title and description for your pull request referencing the issue number alongside.
 * Ensure all tests pass and merge to master.
 * Check that the application works well on production.
