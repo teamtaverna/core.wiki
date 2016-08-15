@@ -6,6 +6,10 @@ If you created a new migration file while working with django models, just befor
 ```
 python manage.py migrate <app_name> <previous_migration_file_number>
 ```
+or if your migration file is the first (0001)
+```
+python manage.py migrate <app> zero
+```
 
 2) Delete the migration file you created
 
