@@ -28,6 +28,10 @@ Monday of the third week is Cycle Day 1 (again).
 Note that meals may not be served on some cycle days e.g during weekends in Andela Lagos. The admin simply does not schedule any menu items on these days.
 A property, current_cycle_day is associated with a timetable to keep track of the particular day of the cycle that marks ‘today’. This property should be auto-updated on a daily basis for each timetable and may also be adjusted by an admin to correct for shifts or changes in the timetable cycle.
 
+**UserProfile**
+
+A UserProfile is extra information about users that are not built into Django's default user model. Example can be google user id, facebook id, etc.
+
 **User**
 
 A user is anyone with access to the application. The user who creates the team account is referred to as the super-admin. He/She can invite other users to become admins by associating them with one or more timetables, giving them the ability to manage those timetables based on the level of privileges set.
@@ -53,9 +57,9 @@ A Course represents the particular dish served as one of the successive parts of
 
 A dish represents the actual food served as a given course under an option of a meal on a cycle day in a timetable. For example, Coconut rice garnished with fish stew and chicken or just  Ice-cream.
 
-**Rating**
+**Review**
 
-A Rating represents the rating and comments submitted by users about the particular MenuItem (i.e the combination of the meal and meal option) that they had on a particular day of the cycle.
+A Review represents the review submitted by users about the particular MenuItem (i.e the combination of the meal and meal option) that they had on a particular day of the cycle.
 
 **Weekday**
 
