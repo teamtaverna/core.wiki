@@ -35,7 +35,9 @@ A UserProfile is extra information about users that are not built into Django's 
 **User**
 
 A user is anyone with access to the application. The user who creates the team account is referred to as the super-admin. He/She can invite other users to become admins by associating them with one or more timetables, giving them the ability to manage those timetables based on the level of privileges set.
-MenuItem
+
+**MenuItem**
+
 A MenuItem represents the particular meal combination option that is to be served on a given cycle-day of a particular timetable. For example, the combination of coconut rice and chicken for main course and ice-cream for dessert served as Option 1 for lunch on Cycle-Day 2 on Andela Lagos timetable. MenuItem is closely related to dishes and courses explained below.
 
 **Meal**
