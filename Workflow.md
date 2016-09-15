@@ -6,6 +6,7 @@
 * We encourage atomic commits on feature branches.
 * Ensure that the code is test driven.
 * Rebase continually with master while working.
+* Run flake 8 checks on your code using this command ` flake8 .` before pushing. Remember the dot after flake8 in the command.
 * Create a pull request to staging for review and move the Trello card to `Code review`.
 * Type a title and description for your pull request referencing the issue number alongside.
 * Ask two people to review your code by mentioning them on the GitHub issue/pull request.
