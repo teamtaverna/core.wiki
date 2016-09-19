@@ -6,7 +6,7 @@
 * We encourage atomic commits on feature branches.
 * Commit message should be in [imperative present tense](https://git-scm.com/book/ch5-2.html). In other words, use commands. `Instead of "I added tests for" or "Adding tests for," use "Add tests for."`
 * Ensure that the code is test driven.
-* Rebase continually with master while working.
+* Rebase continually with staging while working since that is the base branch for initial PR.
 * Run flake 8 checks on your code using this command ` flake8 .` before pushing. Remember the dot after flake8 in the command.
 * Create a pull request to staging for review and move the Trello card to `Code review`.
 * Type a title and description for your pull request referencing the issue number alongside.
