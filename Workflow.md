@@ -2,7 +2,7 @@
 * Add yourself as a member and move it to `In Progress` list
 * Every Github issue has a corresponding Trello card with said issue's link. However, if there is no issue link, create a Github issue and add the link to as part of the description on the Trello card.
 * Assign yourself to the issue on Github.
-* Checkout to a new branch using the issue number and a summary of the issue as the branch name. For example, `45__create_admin_page`.
+* Checkout to a new branch from staging using the issue number and a summary of the issue as the branch name. For example, `45__create_admin_page`.
 * We encourage atomic commits on feature branches.
 * Commit message should be in [imperative present tense](https://git-scm.com/book/ch5-2.html). In other words, use commands. `Instead of "I added tests for" or "Adding tests for," use "Add tests for."`
 * Ensure that the code is test driven.
