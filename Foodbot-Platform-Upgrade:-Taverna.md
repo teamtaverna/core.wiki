@@ -68,6 +68,7 @@ A Review represents the review submitted by users about the particular MenuItem 
 Weekday simply represents a day of the week e.g Monday, Tuesday, Saturday etc. The relationship between weekdays and a timetable specifies which days of the week meals can be scheduled to be served. If a weekday is active for a given timetable, meals can be scheduled to be served on that particular day and the reverse is the case when that weekday is inactive. For example, Mondays through Fridays are the active days for Andela Lagos timetable, while Saturdays and Sundays are the inactive days (meals cannot be scheduled nor served on those days).
 
 **Event**
+
 An event represents a date or range of dates to which a specific action can be assigned. For example, during Christmas when members of the organisation go on break, an event (spanning the entire festive period) can be created and assigned a block action to prevent food scheduling or user ratings during that period.
 
 
