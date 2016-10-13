@@ -70,4 +70,5 @@ Weekday simply represents a day of the week e.g Monday, Tuesday, Saturday etc. T
 **Event**
 An event represents a date or range of dates to which a specific action can be assigned. For example, during Christmas when members of the organisation go on break, an event (spanning the entire festive period) can be created and assigned a block action to prevent food scheduling or user ratings during that period.
 
-![](https://www.lucidchart.com/publicSegments/view/abc7f1b1-13a8-4a63-8017-e010feeb4f55/image.jpeg)
+
+![ERD DIAGRAM](https://www.lucidchart.com/publicSegments/view/a6700c03-e82e-4194-88bc-d48b7cc85f81/image.jpeg)
